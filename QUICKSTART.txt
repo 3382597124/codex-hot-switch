@@ -1,0 +1,11 @@
+﻿Codex Hot Switch - Quick Start
+==============================
+
+1. Double-click "双击启动Codex热切换.cmd".
+2. On first launch:
+   - Automatically checks Node.js (>=20.3) or downloads official portable Node.js.
+   - Reads your current Codex relay URL & API Key from ~/.codex and imports it.
+   - Selects that relay, points Codex to http://127.0.0.1:17890/v1, and restarts the ChatGPT (Codex) window.
+   - Opens the Hot-Switch Console window where you can add, edit, delete, and hot-switch routes live.
+
+All keys stay strictly on your local computer inside data\configs.json.

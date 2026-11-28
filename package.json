@@ -1,0 +1,18 @@
+{
+  "name": "codex-hot-switch",
+  "version": "1.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=20.3"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check codex-import.js && node --check api-detect.js && node --check async-config-writer.js && node --check diagnostics.js && node --check diagnostic-log.js && node --check claude-account-manager.js && node --check claude-model-probe.js && node --check helmx-upstream-bridge.js && node --check public/app.js",
+    "test": "npm run test:unit",
+    "test:unit": "node --test test/*.test.js",
+    "test:coverage": "node --test --experimental-test-coverage test/*.test.js",
+    "test:ops": "powershell -NoProfile -ExecutionPolicy Bypass -File test/launcher.test.ps1",
+    "test:ui": "node test/ui-smoke.cjs",
+    "test:all": "npm run check && npm run test:unit && npm run test:ops"
+  }
+}
